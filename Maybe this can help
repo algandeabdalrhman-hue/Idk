@@ -1,0 +1,401 @@
+And make it choose random emails not ab and make it choose emails any letters maybe these can help GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=4231395689906391 200
+
+Response Headers
+
+content-length: 13866
+
+content-type: application/json; charset=UTF-8
+
+{"sodar_query_id":"T80Oa7DBDOGO7NMPx7WN8Qo","injector_basename":"sodar2","bg_hash_basename":"L8uTFvrF0r1nK0gwqXb4ldkGoza4Pgo55Cqe59VPgRk","bg_binary":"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","rc_enable":"y","bg_snapshot_delay_ms":"500","is_gen_204":"0"}
+
+ GET https://yopmail.com/#google_vignette 200
+
+Response Headers
+
+cache-control: private, no-cache
+
+content-encoding: gzip
+
+content-length: 12078
+
+content-type: text/html; charset=UTF-8
+
+date: Tue, 01 Dec 2026 13:36:14 GMT
+
+etag: W/"3680437536-01490030-AQFAWJU4T480tYgRQVe2t_h9_U4B4lqQOZbQcdii"
+
+last-modified: Tue, 01 Dec 2026 13:36:14 GMT
+
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+
+vary: Accept-Encoding
+
+x-content-type-options: nosniff
+
+x-frame-options: sameorigin
+
+<!DOCTYPE html><html class="yp-themed" lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YOPmail | Free Temporary Email &amp; Disposable Inbox</title><meta name="description" content="Free temp mail with no sign-up. Receive emails at a disposable address, reply when the option is available and write to other YOPmail addresses."><meta name="robots" content="max-image-preview:large"><meta http-equiv="Content-Security-Policy" content="base-uri 'self';object-src 'none';form-action 'self'"><link rel="canonical" href="https://yopmail.com/"><link rel="alternate" hreflang="x-default" href="https://yopmail.com/"><link rel="alternate" hreflang="en-US" href="https://yopmail.com/"><link rel="alternate" hreflang="en" href="https://yopmail.com/en/"><link rel="alternate" hreflang="fr" href="https://yopmail.com/fr/"><link rel="alternate" hreflang="es" href="https://yopmail.com/es/"><link rel="alternate" hreflang="it" href="https://yopmail.com/it/"><link rel="alternate" hreflang="pl" href="https://yopmail.com/pl/"><link rel="alternate" hreflang="zh" href="https://yopmail.com/zh/"><link rel="alternate" hreflang="uk" href="https://yopmail.com/uk/"><link rel="alternate" hreflang="ru" href="https://yopmail.com/ru/"><link rel="alternate" hreflang="de" href="https://yopmail.com/de/"><link rel="alternate" hreflang="tr" href="https://yopmail.com/tr/"><link rel="alternate" hreflang="id" href="https://yopmail.com/id/"><link rel="alternate" hreflang="pt" href="https://yopmail.com/pt/"><link rel="alternate" hreflang="vi" href="https://yopmail.com/vi/"><link rel="alternate" hreflang="ja" href="https://yopmail.com/ja/"><link rel="alternate" hreflang="ko" href="https://yopmail.com/ko/"><link rel="alternate" hreflang="nl" href="https://yopmail.com/nl/"><link rel="alternate" hreflang="ro" href="https://yopmail.com/ro/"><link rel="alternate" hreflang="th" href="https://yopmail.com/th/"><link rel="alternate" hreflang="ms" href="https://yopmail.com/ms/"><meta property="og:type" content="website"><meta property="og:title" content="YOPmail | Free Temporary Email &amp; Disposable Inbox"><meta property="og:description" content="Free temp mail with no sign-up. Receive emails at a disposable address, reply when the option is available and write to other YOPmail addresses."><meta property="og:url" content="https://yopmail.com/"><meta property="og:site_name" content="YOPmail"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://yopmail.com/assets/8083afb4e64b0ef4bd987d147809dc66/share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="YOPmail logo with an envelope and an @ symbol."><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="it_IT"><meta property="og:locale:alternate" content="pl_PL"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="uk_UA"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:locale:alternate" content="id_ID"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="vi_VN"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="nl_NL"><meta property="og:locale:alternate" content="ro_RO"><meta property="og:locale:alternate" content="th_TH"><meta property="og:locale:alternate" content="ms_MY"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="YOPmail | Free Temporary Email &amp; Disposable Inbox"><meta name="twitter:description" content="Free temp mail with no sign-up. Receive emails at a disposable address, reply when the option is available and write to other YOPmail addresses."><meta name="twitter:image" content="https://yopmail.com/assets/8083afb4e64b0ef4bd987d147809dc66/share.jpg"><meta name="twitter:image:alt" content="YOPmail logo with an envelope and an @ symbol."><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"YOPmail","url":"https://yopmail.com/"}</script><script>(()=>{const root = document.documentElement;if(!root.classList.contains('yp-themed'))return;const release =()=>{root.classList.remove('yp-navigation-pending');removeEventListener('error',failed,true);};const failed = event =>{if((event.target?.tagName === 'SCRIPT' && event.target.src.endsWith('/site.js'))|| event.filename?.endsWith('/site.js'))release();};addEventListener('error',failed,true);addEventListener('load',release,{once:true});root.classList.add('yp-navigation-pending');try{const choice = localStorage.getItem('yp-appearance');if(choice === 'light' || choice === 'dark')root.dataset.theme = choice;}catch{}})();</script><link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/assets/a9ba1954ade7859ae3f76fa05a7aed72/favicon.ico"><link rel="icon" type="image/svg+xml" sizes="any" href="/assets/c49b8dc4ab724b0d7558a123c55c2e3a/favicon.svg"><link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="YOPmail"><!-- TradeDoubler site verification 1894006 --><!-- TradeDoubler site verification 1896405 --><link id="site-style" rel="stylesheet" href="/assets/2dd9a2555552476b0ab635da1af30a98/site.css"><script src="/assets/e0c4063db679fa922380d816c555e6c1/common.js" defer></script><script src="/assets/4d0f7bdd71e3d6e36641f0c0dae6237e/site.js" defer></script><script src="/assets/87dfd61e5b90f435d166866587e53fdb/home.js" defer></script><template id="site-ad-sdk"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5609129721109980" crossorigin="anonymous"></script></template>
+
+    
+
+<style>.site_ad_top{display:block;width:100%;height:150px}.site_ad_middle{display:block;width:100%;height:250px}.site_ad_side{display:none;width:100%;height:190px}.site_ad_bottom_mobile{display:block;width:100%;height:150px}.site_ad_bottom_desktop{display:none;width:100%;height:250px}@media(min-width:960px){.site_ad_top{height:90px}.site_ad_side,.site_ad_bottom_desktop{display:block}.site_ad_bottom_mobile{display:none}}</style></head><body><a class="yp-skip-link" id="yp-skip-link" href="#yp-name">Skip to email input</a><div id="site" lang="en" data-brand="yopmail" data-domain="yopmail.com" data-home="/" data-ad-ready="true" data-force-consent="false"><svg class="yp-icon-definitions" aria-hidden="true" focusable="false"><defs>
+
+<symbol id="yp-icon-alias" viewBox="0 0 32 32"><path d="M4 9h13l5 5v12H4Z"/><path d="M11 5h12l5 5v12M8 15h9m-9 5h6" class="yp-icon-accent"/><circle cx="23" cy="10" r="1" class="yp-icon-fill"/></symbol>
+
+<symbol id="yp-icon-domains" viewBox="0 0 32 32"><path d="M3 6h8m-8 10h8M3 26h8M11 6l6 10-6 10m0-10h8"/><path d="M20 11h9v10h-9Z" class="yp-icon-accent"/><path d="m20 12 4.5 4 4.5-4" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-test" viewBox="0 0 32 32"><path d="M4 7h20v18H4Z"/><path d="m4 8 10 8 10-8"/><path d="m17 22 4 4 9-10" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-exchange" viewBox="0 0 32 32"><circle cx="6" cy="6" r="2.4"/><circle cx="26" cy="6" r="2.4"/><path d="M1.5 14v-1a4.5 4.5 0 0 1 9 0v1M21.5 14v-1a4.5 4.5 0 0 1 9 0v1"/><rect x="5" y="20" width="22" height="11" rx="2.5"/><path d="m6 21 8 5a3.5 3.5 0 0 0 4 0l8-5"/><path d="m7 16 3 3m15-3-3 3" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-games" viewBox="0 0 32 32"><path d="M7 6h18l3 4v16H4V10Z"/><path d="M8 10h16M9 17h8m-4-4v8"/><circle cx="23" cy="16" r="1.7" class="yp-icon-accent-fill"/><circle cx="21" cy="22" r="1.7" class="yp-icon-accent-fill"/></symbol>
+
+<symbol id="yp-icon-copy" viewBox="0 0 32 32"><path d="M5 5h14v5H10v17H5Z"/><path d="M14 12h13v16H14Zm3 5h7m-7 5h5" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-support" viewBox="0 0 32 32"><path d="M16 16 9 9C4 3 16-1 16 6c0-7 12-3 7 3Z" class="yp-icon-accent"/><path d="M4 25h6l4 3 12-6c3-2 1-5-2-4l-7 3h-5m-2 0h6c3 0 3-4 0-4H9l-5 4Z"/></symbol>
+
+<symbol id="yp-icon-free" viewBox="0 0 32 32"><path d="M5 6h22v6c-5 0-5 8 0 8v6H5v-6c5 0 5-8 0-8Z"/><ellipse cx="16" cy="16" rx="4" ry="6" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-mail-retention" viewBox="0 0 32 32"><path d="M15 25H3V6h25v9M4 7l11.5 9L27 7"/><circle cx="23" cy="23" r="7" class="yp-icon-paper"/><path d="M23 19v4l3 2" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-years" viewBox="0 0 32 32"><path d="M4 9h23v18H4Zm0 5h23M9 5v8m13-8v8"/><text x="7" y="24" class="yp-icon-year-text yp-icon-fill">20</text><path d="M24 18v6m-3-3h6" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-inbox" viewBox="0 0 32 32"><path d="M4 17h7l3 4h5l3-4h6v10H4Z"/><path d="M9 6h15v11M9 6l7.5 6L24 6" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-info" viewBox="0 0 32 32"><path d="M4 5h24v19H13l-7 5v-5H4Z"/><path d="M16 13v7" class="yp-icon-accent"/><circle cx="16" cy="9" r="1.3" class="yp-icon-accent-fill"/></symbol>
+
+<symbol id="yp-icon-clear" viewBox="0 0 32 32"><path d="m12 7-9 9 9 9h16V7Z"/><path d="m15 12 8 8m-8 0 8-8" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-menu" viewBox="0 0 32 32"><path d="M10 8h18M10 16h13M10 24h18"/><path d="M4 8h1m-1 8h1m-1 8h1" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-remove" viewBox="0 0 32 32"><path d="M7 10h18l-2 18H9ZM12 10V5h8v5M4 10h24"/><path d="M12 17h8" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-clear-history" viewBox="0 0 32 32"><path d="M5 5h17M5 11h17M5 17h10M5 23h10"/><path d="m21 17 8 8m-8 0 8-8" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-more" viewBox="0 0 32 32"><circle cx="16" cy="7" r="2"/><circle cx="16" cy="16" r="2" class="yp-icon-accent"/><circle cx="16" cy="25" r="2"/></symbol>
+
+<symbol id="yp-icon-forward" viewBox="0 0 32 32"><path d="M5 16h21m-8-7 8 7-8 7"/><path d="M5 12v8" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-back" viewBox="0 0 32 32"><path d="M27 16H6m8-7-8 7 8 7"/><path d="M27 12v8" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-thanks" viewBox="0 0 32 32"><path d="M8 4h16l5 8-3 13-10 4L6 25 3 12Z"/><path d="m9 16 5 5 10-11" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-share-alias" viewBox="0 0 32 32"><path d="M3 6h15v18H3Zm4 5h7m-7 6h4"/><path d="M13 27h8v-8h8m-5-5 5 5-5 5" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-letter" viewBox="0 0 32 32"><path d="M4 8h19l5 5v13H4Z"/><path d="m5 10 10 8 12-7" class="yp-icon-accent"/><path d="M8 23h8"/></symbol>
+
+<symbol id="yp-icon-empty" viewBox="0 0 32 32"><path d="M4 9h24v18H4ZM4 16h7l3 4h4l3-4h7"/><path d="M13 8h6" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-public-domain" viewBox="0 0 32 32"><path d="M2.5 16C6 9.5 10.5 6 16 6s10 3.5 13.5 10C26 22.5 21.5 26 16 26S6 22.5 2.5 16Z"/><circle cx="16" cy="16" r="4.5" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-unlisted" viewBox="0 0 32 32"><path d="M3 16a26 26 0 0 1 7.1-7.8M14.5 6.1 16 6c5.5 0 10 3.5 13.5 10a27 27 0 0 1-6 7.1M19.2 25.6c-1 .3-2.1.4-3.2.4-5.5 0-10-3.5-13.5-10"/><path d="M12.8 12.8a4.5 4.5 0 0 0 6.4 6.4M16.8 11.6a4.5 4.5 0 0 1 3.6 3.6"/><path d="m4 4 24 24" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-flow" viewBox="0 0 32 32"><path d="M3 6h6v8h14M3 26h6v-8h14"/><path d="m20 10 6 6-6 6" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-full" viewBox="0 0 32 32"><path d="M5 13V5h8m6 0h8v8M5 19v8h8m6 0h8v-8"/><path d="m12 12-7-7m15 15 7 7" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-exit-full" viewBox="0 0 32 32"><path d="M4 12h8V4m8 0v8h8M4 20h8v8m8 0v-8h8"/><path d="m5 5 7 7m15 15-7-7" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-play" viewBox="0 0 32 32"><path d="M9 5v22l17-11Z"/><path d="m13 11 8 5-8 5" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-pause" viewBox="0 0 32 32"><path d="M7 6h6v20H7Z"/><path d="M20 6h6v20h-6Z" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-restart" viewBox="0 0 32 32"><path d="M5 7v18m20-19L10 16l15 10Z"/><path d="M5 16h5" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-fast" viewBox="0 0 32 32"><path d="m4 6 12 10L4 26Z"/><path d="m17 6 12 10-12 10" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-end" viewBox="0 0 32 32"><path d="M7 7h18v18H7Z"/><path d="M11 21h10" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-close" viewBox="0 0 32 32"><path d="m7 7 18 18M7 25 25 7"/><path d="M24 7h1v1" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-down" viewBox="0 0 32 32"><path d="m6 11 10 11 10-11"/></symbol>
+
+<symbol id="yp-icon-generator" viewBox="0 0 32 32">
+
+      <g class="yp-icon-stroke-17">
+
+        <g transform="rotate(14 20 11)">
+
+          <rect x="12" y="3" width="16" height="16" rx="2.8"/>
+
+          <g class="yp-icon-accent-fill"><circle cx="16" cy="7" r="1.2"/><circle cx="20" cy="11" r="1.2"/><circle cx="24" cy="15" r="1.2"/></g>
+
+        </g>
+
+        <g transform="rotate(-12 11 21)">
+
+          <rect x="3" y="13" width="16" height="16" rx="2.8" class="yp-icon-paper"/>
+
+          <circle cx="11" cy="21" r="1.7" class="yp-icon-fill"/>
+
+        </g>
+
+      </g>
+
+    </symbol>
+
+<symbol id="yp-icon-add-domain" viewBox="0 0 32 32">
+
+      <g>
+
+        <circle cx="12.5" cy="18.5" r="10.5"/>
+
+        <ellipse cx="12.5" cy="18.5" rx="4.5" ry="10.5"/>
+
+        <path d="M4 13.5q8.5 5 17 0M4 23.5q8.5-5 17 0"/>
+
+        <path d="M26 2v10m-5-5h10" class="yp-icon-accent"/>
+
+      </g>
+
+    </symbol>
+
+<symbol id="yp-icon-disclosure-closed" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 7 5 5-5 5" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-disclosure-open" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m7 10 5 5 5-5" class="yp-icon-accent"/></symbol>
+
+<symbol id="yp-icon-ad-at" viewBox="0 -914 954.58984375 1000"><path d="M560.06,-193.85L557.62,-193.85C534.18,-123.86 488.28,-88.87 419.92,-88.87 376.3,-88.87 341.15,-105.22 314.45,-137.94 287.76,-170.65 274.41,-214.68 274.41,-270.02 274.41,-343.26 292.72,-404.13 329.35,-452.64 365.97,-501.14 414.23,-525.39 474.12,-525.39 496.91,-525.39 517.25,-519.12 535.16,-506.59 553.06,-494.06 564.62,-479 569.82,-461.43L571.29,-461.43C572.27,-470.54,574.71,-489.26,578.61,-517.58L659.67,-517.58C644.37,-345.7 636.72,-258.14 636.72,-254.88 636.72,-190.43 653.48,-158.2 687.01,-158.2 717.61,-158.2 743,-176.19 763.18,-212.16 783.37,-248.13 793.46,-294.76 793.46,-352.05 793.46,-436.69 766.19,-505.78 711.67,-559.33 657.15,-612.87 581.54,-639.65 484.86,-639.65 392.09,-639.65 315.27,-607.26 254.39,-542.48 193.52,-477.7 163.09,-396.65 163.09,-299.32 163.09,-203.29 192.38,-125.81 250.98,-66.89 309.57,-7.98 388.51,21.48 487.79,21.48 565.92,21.48 632.81,8.14 688.48,-18.55L688.48,56.64C631.51,80.73 560.38,92.77 475.1,92.77 355.31,92.77 258.79,56.97 185.55,-14.65 112.3,-86.26 75.68,-180.01 75.68,-295.9 75.68,-415.04 114.42,-513.83 191.89,-592.29 269.37,-670.74 368.33,-709.96 488.77,-709.96 601.73,-709.96 695.23,-677.08 769.29,-611.33 843.34,-545.57 880.37,-459.8 880.37,-354 880.37,-276.53 860.27,-212.97 820.07,-163.33 779.87,-113.69 730.79,-88.87 672.85,-88.87 597.98,-88.87 560.38,-123.86 560.06,-193.85z M482.42,-456.05C446.61,-456.05 417.72,-438.48 395.75,-403.32 373.78,-368.16 362.79,-324.38 362.79,-271.97 362.79,-236.82 370.2,-209.07 385.01,-188.72 399.82,-168.38 419.6,-158.2 444.34,-158.2 480.14,-158.2 508.46,-176.68 529.3,-213.62 550.13,-250.57 560.55,-299.48 560.55,-360.35 560.55,-424.15 534.51,-456.05 482.42,-456.05z"/></symbol>
+
+</defs></svg>
+
+<svg width="0" height="0" aria-hidden="true" class="yp-inline-0">
+
+        <defs>
+
+          <filter id="yp-decorative-at-blue" color-interpolation-filters="sRGB">
+
+            <feFlood flood-color="#063752"></feFlood>
+
+            <feComposite in2="SourceAlpha" operator="in"></feComposite>
+
+          </filter>
+
+        </defs>
+
+      </svg><div class="yp-page"><header class="yp-header"><svg class="yp-icon-definitions" aria-hidden="true" focusable="false"><defs><symbol id="yp-icon-appearance" viewBox="0 0 32 32"><circle cx="16" cy="16" r="10"></circle><path class="yp-icon-fill" d="M16 6a10 10 0 0 1 0 20Z"></path></symbol></defs></svg>
+
+<span class="yp-brand-at" aria-hidden="true"><img src="/assets/8843f09580e5f5cbf92273658eca43a2/at.svg" width="1254" height="1254" alt=""></span>
+
+          <a class="yp-logo" lang="en" href="/" aria-label="YOPmail home"><img src="/assets/10279edde811405f6ff9c5e0251bd604/logo.svg" alt="YOPmail" width="1660" height="366"></a>
+
+          <nav id="yp-nav" aria-label="Main navigation">
+
+            <a href="/#yp-tools">Tools</a>
+
+            <a href="/#yp-how">How it works</a>
+
+            <a href="/#yp-help">Help</a>
+
+          <details class="yp-appearance" hidden><summary><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-appearance"></use></svg><span>Appearance</span></summary><fieldset><legend class="yp-sr">Appearance</legend><label><input type="radio" data-theme-choice value="system"><span>System</span></label><label><input type="radio" data-theme-choice value="light"><span>Light</span></label><label><input type="radio" data-theme-choice value="dark"><span>Dark</span></label></fieldset></details>
+
+</nav>
+
+          <details class="yp-appearance" hidden><summary title="Appearance"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-appearance"></use></svg><span>Appearance</span></summary><fieldset><legend class="yp-sr">Appearance</legend><label><input type="radio" data-theme-choice value="system"><span>System</span></label><label><input type="radio" data-theme-choice value="light"><span>Light</span></label><label><input type="radio" data-theme-choice value="dark"><span>Dark</span></label></fieldset></details>
+
+          <details class="yp-language" lang="en"><summary><span aria-hidden="true">EN</span><span class="yp-sr">Language : English</span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-down"></use></svg></summary><svg class="yp-icon-definitions" aria-hidden="true" focusable="false"><defs>
+
+<symbol id="yp-flag-en" viewBox="0 0 30 20"><path fill="#012169" d="M0 0h30v20H0z"/><path d="m0 0 30 20M30 0 0 20" stroke="#fff" stroke-width="5"/><path d="m0 0 30 20M30 0 0 20" stroke="#c8102e" stroke-width="1.8"/><path fill="#fff" d="M0 6.5h30v7H0zM11.5 0h7v20h-7z"/><path fill="#c8102e" d="M0 8h30v4H0zM13 0h4v20h-4z"/></symbol>
+
+<symbol id="yp-flag-fr" viewBox="0 0 30 20"><path fill="#002654" d="M0 0h10v20H0z"/><path fill="#fff" d="M10 0h10v20H10z"/><path fill="#ed2939" d="M20 0h10v20H20z"/></symbol>
+
+<symbol id="yp-flag-es" viewBox="0 0 30 20"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/><path fill="#aa151b" d="M7 8h4v4a2 2 0 0 1-4 0z"/><path fill="#f8e5a0" d="M8 9h2v3H8z"/><path fill="#aa151b" d="m7 7 1-1 1 1 1-1 1 1v1H7z"/></symbol>
+
+<symbol id="yp-flag-it" viewBox="0 0 30 20"><path fill="#009246" d="M0 0h10v20H0z"/><path fill="#fff" d="M10 0h10v20H10z"/><path fill="#ce2b37" d="M20 0h10v20H20z"/></symbol>
+
+<symbol id="yp-flag-pl" viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v10H0z"/><path fill="#dc143c" d="M0 10h30v10H0z"/></symbol>
+
+<symbol id="yp-flag-zh" viewBox="0 0 30 20"><path fill="#de2910" d="M0 0h30v20H0z"/><path fill="#ffde00" d="m5 2 .67 2.07h2.18L6.09 5.35l.67 2.07L5 6.14 3.24 7.42l.67-2.07L2.15 4.07h2.18zM10 1l.3.92h.97l-.78.57.3.92-.79-.57-.79.57.3-.92-.78-.57h.97zM12 4l.3.92h.97l-.78.57.3.92-.79-.57-.79.57.3-.92-.78-.57h.97zM12 7l.3.92h.97l-.78.57.3.92-.79-.57-.79.57.3-.92-.78-.57h.97zM10 10l.3.92h.97l-.78.57.3.92-.79-.57-.79.57.3-.92-.78-.57h.97z"/></symbol>
+
+<symbol id="yp-flag-uk" viewBox="0 0 30 20"><path fill="#0057b7" d="M0 0h30v10H0z"/><path fill="#ffd700" d="M0 10h30v10H0z"/></symbol>
+
+<symbol id="yp-flag-ru" viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v7H0z"/><path fill="#0039a6" d="M0 6.667h30v6.666H0z"/><path fill="#d52b1e" d="M0 13.333h30V20H0z"/></symbol>
+
+<symbol id="yp-flag-de" viewBox="0 0 30 20"><path fill="#000" d="M0 0h30v7H0z"/><path fill="#d00" d="M0 6.667h30v6.666H0z"/><path fill="#ffce00" d="M0 13.333h30V20H0z"/></symbol>
+
+<symbol id="yp-flag-tr" viewBox="0 0 30 20"><path fill="#e30a17" d="M0 0h30v20H0z"/><circle fill="#fff" cx="12" cy="10" r="5"/><circle fill="#e30a17" cx="13.5" cy="10" r="4"/><path fill="#fff" d="m18.7 6.8.8 2.3h2.4L20 10.5l.7 2.3-2-1.4-1.9 1.4.7-2.3-1.9-1.4H18z"/></symbol>
+
+<symbol id="yp-flag-id" viewBox="0 0 30 20"><path fill="#ff0000" d="M0 0h30v10H0z"/><path fill="#fff" d="M0 10h30v10H0z"/></symbol>
+
+<symbol id="yp-flag-pt" viewBox="0 0 30 20"><path fill="#009b3a" d="M0 0h30v20H0z"/><path fill="#ffdf00" d="m15 2 12 8-12 8L3 10z"/><circle fill="#002776" cx="15" cy="10" r="5"/><path d="M10.3 8.3c3.5-.6 6.6.4 9.2 2.6" fill="none" stroke="#fff" stroke-width="1"/><path fill="#fff" d="M12 11h.6v.6H12zM15 13h.6v.6H15zM17.5 11.6h.6v.6h-.6zM14 9.7h.5v.5H14zM16.5 7.3h.5v.5h-.5z"/></symbol>
+
+<symbol id="yp-flag-vi" viewBox="0 0 30 20"><path fill="#da251d" d="M0 0h30v20H0z"/><path fill="#ff0" d="m15 3 1.6 4.9h5.1l-4.1 3 1.6 4.9-4.2-3-4.2 3 1.6-4.9-4.1-3h5.1z"/></symbol>
+
+<symbol id="yp-flag-ja" viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v20H0z"/><circle fill="#bc002d" cx="15" cy="10" r="6"/></symbol>
+
+<symbol id="yp-flag-ko" viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v20H0z"/><g transform="rotate(-34 15 10)"><circle fill="#003478" cx="15" cy="10" r="4.5"/><path fill="#cd2e3a" d="M10.5 10a4.5 4.5 0 0 1 9 0 2.25 2.25 0 0 1-4.5 0 2.25 2.25 0 0 0-4.5 0"/></g><g fill="none" stroke="#111" stroke-width=".65"><path transform="rotate(-34 5 5)" d="M3 3.8h4M3 5h4M3 6.2h4"/><path transform="rotate(34 25 5)" d="M23 3.8h1.7m.6 0H27M23 5h4M23 6.2h1.7m.6 0H27"/><path transform="rotate(34 5 15)" d="M3 13.8h4M3 15h1.7m.6 0H7M3 16.2h4"/><path transform="rotate(-34 25 15)" d="M23 13.8h1.7m.6 0H27M23 15h1.7m.6 0H27M23 16.2h1.7m.6 0H27"/></g></symbol>
+
+<symbol id="yp-flag-nl" viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#ae1c28" d="M0 0h30v6.667H0z"/><path fill="#21468b" d="M0 13.333h30V20H0z"/></symbol>
+
+<symbol id="yp-flag-ro" viewBox="0 0 30 20"><path fill="#002b7f" d="M0 0h10v20H0z"/><path fill="#fcd116" d="M10 0h10v20H10z"/><path fill="#ce1126" d="M20 0h10v20H20z"/></symbol>
+
+<symbol id="yp-flag-th" viewBox="0 0 30 20"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></symbol>
+
+<symbol id="yp-flag-ms" viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#cc0001" d="M0 0.0000h30v1.4286H0zM0 2.8571h30v1.4286H0zM0 5.7143h30v1.4286H0zM0 8.5714h30v1.4286H0zM0 11.4286h30v1.4286H0zM0 14.2857h30v1.4286H0zM0 17.1429h30v1.4286H0z"/><path fill="#010066" d="M0 0h16v11H0z"/><circle fill="#fc0" cx="6" cy="5.5" r="4"/><circle fill="#010066" cx="7.2" cy="5.5" r="3.4"/><polygon fill="#fc0" points="12.000,2.500 12.300,4.184 13.302,2.797 12.842,4.445 14.345,3.630 13.216,4.914 14.925,4.832 13.350,5.500 14.925,6.168 13.216,6.086 14.345,7.370 12.842,6.555 13.302,8.203 12.300,6.816 12.000,8.500 11.700,6.816 10.698,8.203 11.158,6.555 9.655,7.370 10.784,6.086 9.075,6.168 10.650,5.500 9.075,4.832 10.784,4.914 9.655,3.630 11.158,4.445 10.698,2.797 11.700,4.184"/></symbol>
+
+</defs></svg>
+
+<ul class="yp-language-list"><li><span class="yp-language-current" aria-current="true" lang="en"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-en"></use></svg><span>English</span><span class="yp-language-check" aria-hidden="true">✓</span></span></li><li><a lang="fr" hreflang="fr" href="/fr/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-fr"></use></svg><span>Fran&#231;ais</span></a></li><li><a lang="es" hreflang="es" href="/es/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-es"></use></svg><span>Espa&#241;ol</span></a></li><li><a lang="it" hreflang="it" href="/it/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-it"></use></svg><span>Italiano</span></a></li><li><a lang="pl" hreflang="pl" href="/pl/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-pl"></use></svg><span>Polski</span></a></li><li><a lang="zh" hreflang="zh" href="/zh/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-zh"></use></svg><span>中文</span></a></li><li><a lang="uk" hreflang="uk" href="/uk/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-uk"></use></svg><span>Українська</span></a></li><li><a lang="ru" hreflang="ru" href="/ru/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-ru"></use></svg><span>Русский</span></a></li><li><a lang="de" hreflang="de" href="/de/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-de"></use></svg><span>Deutsch</span></a></li><li><a lang="tr" hreflang="tr" href="/tr/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-tr"></use></svg><span>T&#252;rk&#231;e</span></a></li><li><a lang="id" hreflang="id" href="/id/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-id"></use></svg><span>Bahasa Indonesia</span></a></li><li><a lang="pt" hreflang="pt" href="/pt/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-pt"></use></svg><span>Portugu&#234;s</span></a></li><li><a lang="vi" hreflang="vi" href="/vi/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-vi"></use></svg><span>Tiếng Việt</span></a></li><li><a lang="ja" hreflang="ja" href="/ja/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-ja"></use></svg><span>日本語</span></a></li><li><a lang="ko" hreflang="ko" href="/ko/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-ko"></use></svg><span>한국어</span></a></li><li><a lang="nl" hreflang="nl" href="/nl/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-nl"></use></svg><span>Nederlands</span></a></li><li><a lang="ro" hreflang="ro" href="/ro/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-ro"></use></svg><span>Rom&#226;nă</span></a></li><li><a lang="th" hreflang="th" href="/th/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-th"></use></svg><span>ไทย</span></a></li><li><a lang="ms" hreflang="ms" href="/ms/"><svg class="yp-language-flag" aria-hidden="true" focusable="false" viewBox="0 0 30 20"><use href="#yp-flag-ms"></use></svg><span>Bahasa Melayu</span></a></li></ul></details>
+
+          <button type="button" class="yp-menu" id="yp-menu" aria-label="Open menu" aria-expanded="false" aria-controls="yp-nav"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-menu"></use></svg></button>
+
+        </header>
+
+<main id="yp-top"><div class="yp-home">
+
+          <section class="yp-hero" aria-labelledby="yp-title">
+
+            <div class="yp-intro"><div class="yp-intro-copy">
+
+                <div class="yp-hero-art" aria-hidden="true"><div class="yp-art-at"><img src="/assets/8843f09580e5f5cbf92273658eca43a2/at.svg" width="1254" height="1254" alt=""></div><div class="yp-art-paper"><span></span><span></span><span></span></div><div class="yp-art-envelope"></div></div>
+
+                <h1 id="yp-title">Temporary<br> <span>email.</span></h1>
+
+                <p class="yp-lead">Use a disposable email address without sharing your personal one.</p> </div><div class="yp-ad-perks site-ad " id="yp-ad-perks"><div class="yp-ad-fallback" aria-hidden="true"><svg class="yp-ad-fallback-at" aria-hidden="true" focusable="false" viewBox="0 0 954.58984375 1000"><use href="#yp-icon-ad-at"></use></svg><svg class="yp-icon yp-ad-envelope" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="20" rx="4"></rect><path d="m4 10 9 6.5a5 5 0 0 0 6 0L28 10"></path></svg></div><ins class="site-ad-unit site_ad_side" data-ad-client="ca-pub-5609129721109980" data-ad-slot="5684311954"></ins></div>
+
+            </div>
+
+            <div class="yp-access" aria-label="Open a temporary inbox">
+
+              <div class="yp-access-title"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-inbox"></use></svg><h2>Open an inbox</h2></div>
+
+              <p>Enter a name for your inbox.</p>
+
+              <form id="yp-form" novalidate="" method="post" action="/" data-generate-url="/generate" data-maximum="64" data-server-error="false"><input type="hidden" name="yp" value="s_AQFItMI-EnEZtrS-OTvEKniIoQKR_b3tXOOIlC2Q">
+
+                <label for="yp-name">Your disposable email address</label><p class="yp-box-help" id="yp-box-help">Enter a name for your inbox.</p>
+
+                <div class="yp-inputline"><input id="yp-name" type="text" inputmode="email" autocapitalize="none" autocorrect="off" placeholder="e.g. firefly.7k29" autocomplete="off" spellcheck="false" maxlength="94" required="" aria-describedby="yp-box-help yp-domain yp-name-error" name="login" value="moiffeuregreimeu-6506" aria-invalid="false"><span id="yp-domain" hidden>@yopmail.com</span><button id="yp-clear-input" type="button" class="yp-clear-input" hidden="" aria-label="Clear input"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-clear"></use></svg></button></div>
+
+                <p class="yp-field-error" id="yp-name-error" role="status" aria-live="polite" aria-atomic="true"></p>
+
+                <p class="yp-hint" id="yp-hint">Your inbox is ready to use.</p>
+
+                <button class="yp-primary" type="submit">Open inbox<svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></button>
+
+              </form>
+
+              <button id="yp-generate" class="yp-generate yp-dice" type="button"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-generator"></use></svg>Generate a random address</button>
+
+            </div>
+
+            <div class="yp-hero-bottom"><div class="yp-ad-primary site-ad " id="yp-ad-primary"><div class="yp-ad-fallback" aria-hidden="true"><svg class="yp-ad-fallback-at" aria-hidden="true" focusable="false" viewBox="0 0 954.58984375 1000"><use href="#yp-icon-ad-at"></use></svg><svg class="yp-icon yp-ad-envelope" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="20" rx="4"></rect><path d="m4 10 9 6.5a5 5 0 0 0 6 0L28 10"></path></svg></div><ins class="site-ad-unit site_ad_top" data-ad-client="ca-pub-5609129721109980" data-ad-slot="3963950454"></ins></div>
+
+              <div class="yp-recent" id="yp-recent"><div class="yp-recent-title"><h2>Your recent inboxes</h2><div class="yp-recent-actions"><a class="yp-clear-history" aria-label="Clear your recent inbox list" title="Clear all" href="/?clearlist=1"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-clear-history"></use></svg><span class="yp-clear-label">Clear all</span></a></div></div><div class="yp-history" role="list"><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="moiffeuregreimeu-6506" title="moiffeuregreimeu-6506" aria-label="Open inbox moiffeuregreimeu-6506" href="/?login=moiffeuregreimeu-6506"><span class="yp-history-name">moiffeuregreimeu-6506</span></a><button class="yp-history-more" type="button" data-history-menu="moiffeuregreimeu-6506" aria-label="Actions for inbox moiffeuregreimeu-6506" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="kos" title="kos" aria-label="Open inbox kos" href="/?login=kos"><span class="yp-history-name">kos</span></a><button class="yp-history-more" type="button" data-history-menu="kos" aria-label="Actions for inbox kos" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="zaox" title="zaox" aria-label="Open inbox zaox" href="/?login=zaox"><span class="yp-history-name">zaox</span></a><button class="yp-history-more" type="button" data-history-menu="zaox" aria-label="Actions for inbox zaox" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="ilovebrawlstar" title="ilovebrawlstar" aria-label="Open inbox ilovebrawlstar" href="/?login=ilovebrawlstar"><span class="yp-history-name">ilovebrawlstar</span></a><button class="yp-history-more" type="button" data-history-menu="ilovebrawlstar" aria-label="Actions for inbox ilovebrawlstar" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="ilovebrawlstars" title="ilovebrawlstars" aria-label="Open inbox ilovebrawlstars" href="/?login=ilovebrawlstars"><span class="yp-history-name">ilovebrawlstars</span></a><button class="yp-history-more" type="button" data-history-menu="ilovebrawlstars" aria-label="Actions for inbox ilovebrawlstars" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="peakbrawlstar" title="peakbrawlstar" aria-label="Open inbox peakbrawlstar" href="/?login=peakbrawlstar"><span class="yp-history-name">peakbrawlstar</span></a><button class="yp-history-more" type="button" data-history-menu="peakbrawlstar" aria-label="Actions for inbox peakbrawlstar" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="peak" title="peak" aria-label="Open inbox peak" href="/?login=peak"><span class="yp-history-name">peak</span></a><button class="yp-history-more" type="button" data-history-menu="peak" aria-label="Actions for inbox peak" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="aso" title="aso" aria-label="Open inbox aso" href="/?login=aso"><span class="yp-history-name">aso</span></a><button class="yp-history-more" type="button" data-history-menu="aso" aria-label="Actions for inbox aso" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="2020xd" title="2020xd" aria-label="Open inbox 2020xd" href="/?login=2020xd"><span class="yp-history-name">2020xd</span></a><button class="yp-history-more" type="button" data-history-menu="2020xd" aria-label="Actions for inbox 2020xd" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div><div class="yp-history-item" role="listitem"><a class="yp-history-open" data-mail="oofxd" title="oofxd" aria-label="Open inbox oofxd" href="/?login=oofxd"><span class="yp-history-name">oofxd</span></a><button class="yp-history-more" type="button" data-history-menu="oofxd" aria-label="Actions for inbox oofxd" aria-haspopup="dialog" aria-expanded="false"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-more"></use></svg></button></div></div></div></div>
+
+          </section>
+
+          <section class="yp-tools" id="yp-tools" aria-labelledby="yp-tools-title">
+
+            <div class="yp-section-heading"><h2 class="yp-section-title" id="yp-tools-title">YOPmail tools and features</h2></div>
+
+            <div class="yp-toolgrid">
+
+              <a class="yp-tool" data-feature="generator" href="/email-generator"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-generator"></use></svg><span><strong>Random email generator</strong><span>Generate a random disposable email address with an alias or an alternative domain.</span></span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a>
+
+              <a class="yp-tool" data-feature="domains" href="/alternate-domains"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-domains"></use></svg><span><strong>Alternate domains</strong><span>Use a different domain for your temporary email address and receive messages in the same YOPmail inbox.</span></span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a>
+
+              <a class="yp-tool" data-feature="domain" href="/add-domain"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-add-domain"></use></svg><span><strong>Your own domain</strong><span>Receive emails for your domain right here on YOPmail.</span></span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a>
+
+              <a class="yp-tool" data-feature="alias" href="/email-alias"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-alias"></use></svg><span><strong>Email aliases</strong><span>What is an email alias, and how do you use it?</span></span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a>
+
+              <a class="yp-tool" data-feature="deliverability" data-faq-target="yp-faq-deliverability" href="/#yp-faq-deliverability"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-test"></use></svg><span><strong>Test your emails</strong><span>Check that your emails arrive and review their SPF, DKIM and DMARC results.</span></span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a>
+
+              <a class="yp-tool" data-feature="exchange" data-faq-target="yp-faq-sharing" href="/#yp-faq-sharing"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-exchange"></use></svg><span><strong>Messages and shared inboxes</strong><span>Email another YOPmail address or share an inbox for non-sensitive messages and documents.</span></span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a>
+
+              <a class="yp-tool" data-feature="games" href="/yopgames"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-games"></use></svg><span><span class="yp-tool-badge">New</span><strong>Take a break with YopGames</strong><span>Try a quick game and share your score.</span></span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a>
+
+            </div>
+
+          </section>
+
+          <div class="yp-ad-secondary site-ad " id="yp-ad-secondary"><div class="yp-ad-fallback" aria-hidden="true"><svg class="yp-ad-fallback-at" aria-hidden="true" focusable="false" viewBox="0 0 954.58984375 1000"><use href="#yp-icon-ad-at"></use></svg><svg class="yp-icon yp-ad-envelope" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="20" rx="4"></rect><path d="m4 10 9 6.5a5 5 0 0 0 6 0L28 10"></path></svg></div><ins class="site-ad-unit site_ad_middle" data-ad-client="ca-pub-5609129721109980" data-ad-slot="5302944670"></ins></div>
+
+          <section class="yp-how" id="yp-how" aria-labelledby="yp-how-title">
+
+            <div class="yp-section-heading"><h2 class="yp-section-title" id="yp-how-title">How YOPmail works</h2></div>
+
+            <ol class="yp-steps">
+
+              <li><span class="yp-number">1</span><h3>Choose an inbox name</h3><p>Add @yopmail.com to any name. The inbox already exists. Nothing to create, no sign-up needed.</p></li>
+
+              <li><span class="yp-number">2</span><h3>Use your temporary email</h3><p>Use it for a one-off sign-up or a quick test instead of sharing your personal email address.</p></li>
+
+              <li><span class="yp-number">3</span><h3>Read and reply</h3><p>Read incoming emails, reply when the option is available, or write to another YOPmail address.</p></li>
+
+            </ol>
+
+            <p class="yp-public-note" id="yp-box-public"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-info"></use></svg><span>Choose a long, hard-to-guess name with letters and numbers. YOPmail inboxes have no password, so anyone who knows the name can read them. Use your regular email for personal or sensitive messages.</span></p>
+
+          </section>
+
+          <div class="yp-ad-bottom-mobile site-ad " id="yp-ad-bottom-mobile"><div class="yp-ad-fallback" aria-hidden="true"><svg class="yp-ad-fallback-at" aria-hidden="true" focusable="false" viewBox="0 0 954.58984375 1000"><use href="#yp-icon-ad-at"></use></svg><svg class="yp-icon yp-ad-envelope" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="20" rx="4"></rect><path d="m4 10 9 6.5a5 5 0 0 0 6 0L28 10"></path></svg></div><ins class="site-ad-unit site_ad_bottom_mobile" data-ad-client="ca-pub-5609129721109980" data-ad-slot="9946920783"></ins></div>
+
+          <div class="yp-perks-layout"><ul class="yp-perks" role="list" aria-label="Why use YOPmail">
+
+                  <li><span class="yp-perk-icon"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-free"></use></svg></span><span><strong>Free, no sign-up</strong><span>No fees. No account to create.</span></span></li>
+
+                  <li><span class="yp-perk-icon"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-mail-retention"></use></svg></span><span><strong>Emails kept for 8 days</strong><span>Your inbox doesn’t expire.</span></span></li>
+
+                  <li><span class="yp-perk-icon"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-years"></use></svg></span><span><strong>Over 20 years of experience</strong><span>A trusted name in temporary email.</span></span></li>
+
+                </ul></div>
+
+          <section class="yp-help" id="yp-help" aria-labelledby="yp-help-title">
+
+            <div class="yp-section-heading"><h2 class="yp-section-title" id="yp-help-title">Using YOPmail</h2><div class="yp-help-copy"><p>YOPmail is a free temporary email service. Choose a name for your disposable email address and open the inbox: it’s already available. It’s fast and anonymous, with no sign-up, no password to set and no need to share your personal email address.</p><p class="yp-help-tagline">Use Now &amp; stay Protected!</p><div class="yp-ad-bottom-desktop site-ad " id="yp-ad-bottom-desktop"><div class="yp-ad-fallback" aria-hidden="true"><svg class="yp-ad-fallback-at" aria-hidden="true" focusable="false" viewBox="0 0 954.58984375 1000"><use href="#yp-icon-ad-at"></use></svg><svg class="yp-icon yp-ad-envelope" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="20" rx="4"></rect><path d="m4 10 9 6.5a5 5 0 0 0 6 0L28 10"></path></svg></div><ins class="site-ad-unit site_ad_bottom_desktop" data-ad-client="ca-pub-5609129721109980" data-ad-slot="9946920783"></ins></div></div></div>
+
+            <div class="yp-questions">
+
+              <details id="yp-faq-definition" open=""><summary><svg class="yp-icon yp-disclosure-closed" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-closed"></use></svg><svg class="yp-icon yp-disclosure-open" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-open"></use></svg>What is temp mail?</summary><p>Temp mail is a temporary or disposable email address you can use without giving out your personal address. YOPmail is free: choose an inbox name and read your emails. There’s no account to create.</p></details>
+
+              <details id="yp-faq-uses"><summary><svg class="yp-icon yp-disclosure-closed" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-closed"></use></svg><svg class="yp-icon yp-disclosure-open" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-open"></use></svg>When should I use a temporary email address?</summary><p>Use one for a one-off sign-up, a download link, or to check emails sent by your own website. Choose a name or use the <a class="yp-text-link" data-route="email-generator" href="/email-generator">random email generator</a>. Some websites block disposable email addresses; use your regular email for important accounts.</p></details>
+
+              <details id="yp-faq-sending"><summary><svg class="yp-icon yp-disclosure-closed" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-closed"></use></svg><svg class="yp-icon yp-disclosure-open" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-open"></use></svg>Can I reply to emails or send messages with YOPmail?</summary><p>You can reply to a received email when the Reply button is shown, even if the sender doesn’t use YOPmail. New messages can only be sent to other YOPmail addresses. When available, the Forward button lets you send a received message to your regular email address.</p></details>
+
+              <details id="yp-faq-sharing"><summary><svg class="yp-icon yp-disclosure-closed" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-closed"></use></svg><svg class="yp-icon yp-disclosure-open" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-open"></use></svg>Can I use YOPmail with another person or a group?</summary><p>Pick a YOPmail address each to exchange messages, or use a shared inbox for non-sensitive messages and documents. A shared inbox is not restricted to your group: anyone who knows its name can read the messages.</p></details>
+
+              <details id="yp-faq-deliverability"><summary><svg class="yp-icon yp-disclosure-closed" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-closed"></use></svg><svg class="yp-icon yp-disclosure-open" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-open"></use></svg>How can I test email deliverability?</summary><p>Send a test email to a YOPmail address, then open the received message and view its deliverability report. SPF, DKIM and DMARC checks help you spot configuration issues before a campaign. These checks won’t tell you whether Gmail, Outlook or another provider will put the message in the inbox or the spam folder.</p><p class="yp-emailworld-link"><a class="yp-link-arrow" href="/emailworld"><span class="yp-link-label">Understanding email</span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a></p>
+
+</details>
+
+              <details id="yp-faq-retention"><summary><svg class="yp-icon yp-disclosure-closed" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-closed"></use></svg><svg class="yp-icon yp-disclosure-open" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-open"></use></svg>How long are emails kept?</summary><p>Messages are available in your inbox as soon as YOPmail receives them and are automatically deleted 8 days later. You can also delete them sooner. The inbox name itself does not expire.</p></details>
+
+              <details id="yp-faq-anonymity"><summary><svg class="yp-icon yp-disclosure-closed" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-closed"></use></svg><svg class="yp-icon yp-disclosure-open" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-disclosure-open"></use></svg>Is YOPmail anonymous?</summary><p>You can use an inbox without creating an account in your name or providing identity details or a personal email address. This does not guarantee complete anonymity online. Inboxes have no password: anyone who knows the name can read the messages. Use your regular email for confidential conversations.</p></details>
+
+              <p class="yp-faq-more"><a class="yp-link-arrow" lang="en" href="/faq"><span class="yp-link-label">More answers in the FAQ</span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></a></p>
+
+            </div>
+
+          </section>
+
+        
+
+</div>
+
+</main><div id="yp-recent-menu" class="yp-recent-menu" popover="auto" hidden="" role="dialog" aria-labelledby="yp-recent-menu-title" aria-describedby="yp-recent-menu-name">
+
+          <div class="yp-recent-menu-heading"><h2 id="yp-recent-menu-title">Full inbox name</h2><button type="button" id="yp-recent-menu-close" aria-label="Close"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-close"></use></svg></button></div>
+
+          <p id="yp-recent-menu-name"></p>
+
+          <div class="yp-recent-menu-actions"><button type="button" id="yp-recent-menu-open"><span>Open inbox</span><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-forward"></use></svg></button><button type="button" id="yp-recent-menu-remove"><svg class="yp-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use href="#yp-icon-remove"></use></svg><span>Remove from recent inboxes</span></button></div>
+
+        </div>
+
+<footer class="yp-footer" lang="en"><span class="yp-footer-brand"><picture class="yp-footer-wordmark"><img src="/assets/10279edde811405f6ff9c5e0251bd604/logo.svg" alt="YOPmail" width="1660" height="366" loading="lazy"></picture><span>Temporary email for over 20 years.</span></span><div>
+
+            <a data-footer="help" lang="en" href="/faq">Help</a>
+
+            <a data-footer="support" href="/donate">Support YOPmail</a>
+
+            <a data-footer="contact" href="/contact">Contact</a>
+
+            <a data-footer="privacy" href="/privacy">Privacy</a>
+
+            
+
+            
+
+          </div></footer>
+
+</div></div><script id="site-messages" type="application/json">{"loginLength":"The name before @ cannot exceed 64 characters, including any suffix.","inboxActions":"Actions for inbox {0}","removeHint":"Remove from recent inboxes","domainListCount":"Domains shown: {0} of {1}","required":"Enter an inbox name.","removeInboxAction":"Remove from recent inboxes","fullInboxName":"Full inbox name","menuClose":"Close menu","cleared":"Recent inbox list cleared.","remove":"Remove {0} from recent inboxes","open":"Open inbox {0}","domainAccessError":"Unable to load domains. Please try again.","removed":"Removed from your recent inboxes.","openInboxAction":"Open inbox","menuOpen":"Open menu","loginFormat":"Use letters a to z, numbers, dots, hyphens or underscores. If you add \u002B, follow it with a suffix using the same characters.","closeInboxMenu":"Close","copySuccess":"Copied","copyError":"Could not copy the address. Select it to copy it.","generationError":"Could not generate an address. Please try again."}</script></body></html>
